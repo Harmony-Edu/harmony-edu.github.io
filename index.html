@@ -3,405 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>하모니에듀 | 복지분야 직무교육·평생교육·인성교육·역량강화 교육 및 자문</title>
-<meta name="description" content="하모니에듀(HARMONY EDU)는 복지분야 직무교육·평생교육·인성교육·전문가 역량강화 교육서비스와 교육 자문을 제공하는 교육서비스 기관입니다.">
-<meta property="og:title" content="하모니에듀 HARMONY EDU">
-<meta property="og:description" content="복지분야 직무교육·평생교육·인성교육·전문가 역량강화 교육서비스 및 자문">
-<meta property="og:image" content="logo.png">
-<meta name="theme-color" content="#FFFDF8">
+<title>하모니에듀 HARMONY EDU | 교육서비스 · 교육 자문</title>
+<meta name="description" content="하모니에듀(HARMONY EDU)는 복지분야 직무교육·평생교육·인성교육·전문가 역량강화 교육서비스와 교육 자문을 제공합니다.">
+<meta property="og:title" content="하모니에듀 HARMONY EDU | 교육서비스 · 교육 자문">
+<meta property="og:description" content="하모니에듀(HARMONY EDU)는 복지분야 직무교육·평생교육·인성교육·전문가 역량강화 교육서비스와 교육 자문을 제공합니다.">
+<meta property="og:image" content="https://harmony-edu.github.io/logo.png">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-<style>
-:root{
-  --green:#5CBC45; --green-d:#3E9A2C; --blue:#489CC8; --blue-d:#2F7EAB; --orange:#FC9518; --orange-d:#E07C00;
-  --ink:#1F2A24; --ink2:#4B5650; --mute:#7A847E; --line:#E9E4D8;
-  --bg:#FFFDF8; --cream:#FBF6EA; --mint:#EEF7EA; --sky:#EAF4FA; --peach:#FFF2E2;
-  --r:22px; --shadow:0 18px 50px -24px rgba(60,70,40,.28);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.7;word-break:keep-all;overflow-x:hidden}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,100% - 40px);margin:0 auto}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--green-d);background:var(--mint);padding:6px 14px;border-radius:999px}
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--green)}
-h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.3}
-h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
-.lead{color:var(--ink2);font-size:clamp(17px,1.6vw,19px);margin:18px 0 0;max-width:46ch}
-section{padding:110px 0}
-.btn{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.main{background:var(--ink);color:#fff;box-shadow:0 12px 30px -14px rgba(31,42,36,.6)}
-.btn.main:hover{background:#000}
-.btn.ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
-.btn.ghost:hover{border-color:var(--ink)}
-.btn svg{width:18px;height:18px}
-
-/* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.82);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid transparent;transition:border-color .3s}
-header.scrolled{border-bottom-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
-.brand img{height:40px;width:auto}
-.menu{display:flex;align-items:center;gap:6px}
-.menu a{padding:9px 16px;border-radius:999px;font-size:15px;font-weight:600;color:var(--ink2);transition:background .2s,color .2s}
-.menu a:hover{background:var(--cream);color:var(--ink)}
-.menu a.cta{background:var(--green);color:#fff;margin-left:6px}
-.menu a.cta:hover{background:var(--green-d)}
-.burger{display:none;width:44px;height:44px;border:0;background:transparent;border-radius:12px;cursor:pointer}
-.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto;border-radius:2px;transition:.3s}
-
-/* hero */
-.hero{position:relative;padding:80px 0 120px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:800;margin-top:22px;line-height:1.2}
-.hero h1 .g{color:var(--green)} .hero h1 .b{color:var(--blue)} .hero h1 .o{color:var(--orange)}
-.hero .concept{margin:24px 0 0;font-size:clamp(17px,1.7vw,20px);color:var(--ink2);max-width:34ch}
-.hero .concept b{color:var(--ink);font-weight:700}
-.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
-.chips span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink2)}
-.art{position:relative;aspect-ratio:1/1;max-width:520px;margin-left:auto;width:100%}
-.blob{position:absolute;border-radius:50%;filter:saturate(1.05)}
-.blob.g{width:58%;height:58%;left:4%;top:8%;background:radial-gradient(circle at 35% 30%,#8FD67C,var(--green));animation:float 9s ease-in-out infinite}
-.blob.b{width:50%;height:50%;right:2%;top:30%;background:radial-gradient(circle at 35% 30%,#86C3E3,var(--blue));animation:float 11s ease-in-out infinite reverse;mix-blend-mode:multiply;opacity:.92}
-.blob.o{width:42%;height:42%;left:22%;bottom:2%;background:radial-gradient(circle at 35% 30%,#FFC170,var(--orange));animation:float 10s ease-in-out infinite;mix-blend-mode:multiply;opacity:.92}
-.art .card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46%;aspect-ratio:1/1;border-radius:50%;background:#fff;box-shadow:0 30px 60px -20px rgba(31,42,36,.35);display:grid;place-items:center}
-.art .card img{width:72%}
-.tag{position:absolute;background:#fff;border-radius:16px;padding:10px 16px;font-size:14px;font-weight:700;box-shadow:var(--shadow);display:flex;align-items:center;gap:8px;white-space:nowrap}
-.tag i{width:10px;height:10px;border-radius:50%}
-.tag.t1{left:-2%;top:12%} .tag.t1 i{background:var(--green)}
-.tag.t2{right:-2%;top:6%} .tag.t2 i{background:var(--blue)}
-.tag.t3{right:0;bottom:16%} .tag.t3 i{background:var(--orange)}
-.tag.t4{left:0;bottom:6%} .tag.t4 i{background:var(--ink)}
-@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-14px)}}
-.hero::before{content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;background:radial-gradient(60% 60% at 50% 100%,var(--cream),transparent 70%);z-index:-1}
-
-/* intro */
-.intro{background:var(--cream)}
-.intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
-.intro p{color:var(--ink2);margin:0 0 16px}
-.values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
-.value{background:#fff;border-radius:var(--r);padding:26px 22px;border:1px solid var(--line)}
-.value b{display:block;font-size:20px;letter-spacing:-.02em}
-.value span{display:block;font-size:15px;color:var(--mute);margin-top:6px;line-height:1.55}
-.value .dot{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;font-weight:800;color:#fff}
-
-/* services */
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}
-.svc{position:relative;border-radius:var(--r);padding:34px 30px 32px;background:#fff;border:1px solid var(--line);transition:transform .25s,box-shadow .25s;overflow:hidden}
-.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.svc .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;margin-bottom:22px}
-.svc .ic svg{width:28px;height:28px}
-.svc h3{font-size:22px;font-weight:800}
-.svc p{font-size:15.5px;color:var(--ink2);margin:10px 0 0;line-height:1.65}
-.svc ul{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-.svc li{font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink2)}
-.svc.g .ic{background:var(--mint);color:var(--green-d)}
-.svc.b .ic{background:var(--sky);color:var(--blue-d)}
-.svc.o .ic{background:var(--peach);color:var(--orange-d)}
-.svc.wide{grid-column:span 2;background:linear-gradient(120deg,var(--mint),var(--sky) 55%,var(--peach));border:0}
-.svc.wide .ic{background:#fff}
-
-/* audience + process */
-.aud{background:var(--sky)}
-.aud-list{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
-.aud-item{background:#fff;border-radius:var(--r);padding:28px 22px;text-align:center}
-.aud-item .em{font-size:34px;line-height:1}
-.aud-item b{display:block;margin-top:14px;font-size:18px}
-.aud-item span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px;counter-reset:s}
-.step{position:relative;padding:26px 22px;border-radius:var(--r);background:rgba(255,255,255,.6);border:1.5px dashed rgba(47,126,171,.35)}
-.step::before{counter-increment:s;content:"STEP " counter(s);font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--blue-d)}
-.step b{display:block;font-size:19px;margin-top:8px}
-.step span{display:block;font-size:14.5px;color:var(--ink2);margin-top:6px;line-height:1.6}
-
-/* profile */
-.prof-grid{display:grid;grid-template-columns:340px 1fr;gap:64px;align-items:start}
-.photo{position:relative}
-.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:linear-gradient(135deg,var(--green),var(--blue) 55%,var(--orange));opacity:.9}
-.photo img{position:relative;border-radius:28px;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 25%;background:#fff}
-.who{margin-top:44px}
-.who small{display:block;font-size:14px;font-weight:700;color:var(--green-d);letter-spacing:.04em}
-.who strong{display:block;font-size:30px;letter-spacing:-.02em;margin-top:4px}
-.who span{display:block;color:var(--mute);font-size:15px}
-.prof h2{margin-bottom:8px}
-.blocks{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
-.block{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 28px 22px}
-.block h3{font-size:15px;font-weight:800;letter-spacing:.04em;color:var(--mute);margin-bottom:14px}
-.block.full{grid-column:1/-1}
-.career{list-style:none;margin:0;padding:0;position:relative}
-.career li{position:relative;padding:0 0 18px 28px}
-.career li::before{content:"";position:absolute;left:5px;top:10px;width:11px;height:11px;border-radius:50%;background:#fff;border:2.5px solid var(--green)}
-.career li::after{content:"";position:absolute;left:10px;top:24px;bottom:-4px;width:1.5px;background:var(--line)}
-.career li:last-child::after{display:none}
-.career li:last-child::before{background:var(--orange);border-color:var(--orange)}
-.career b{font-size:17px}
-.career em{font-style:normal;font-size:14px;font-weight:700;color:var(--blue-d);margin-left:8px;background:var(--sky);padding:2px 9px;border-radius:999px}
-.certs{display:flex;flex-wrap:wrap;gap:8px}
-.certs span{font-size:15px;font-weight:600;padding:9px 15px;border-radius:12px;background:var(--cream);border:1px solid var(--line)}
-.edu b{font-size:17px}
-
-/* contact */
-.contact{padding:0 0 110px}
-.cbox{border-radius:36px;padding:70px 64px;background:var(--ink);color:#fff;position:relative;overflow:hidden;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.cbox::before,.cbox::after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}
-.cbox::before{width:340px;height:340px;right:-80px;top:-120px;background:var(--green);opacity:.35}
-.cbox::after{width:260px;height:260px;right:140px;bottom:-150px;background:var(--orange);opacity:.32}
-.cbox h2{color:#fff;position:relative}
-.cbox p{color:rgba(255,255,255,.75);margin:14px 0 0;position:relative;max-width:40ch}
-.cside{position:relative;display:flex;flex-direction:column;gap:12px;align-items:stretch}
-.mail{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:16px 18px}
-.mail small{display:block;font-size:12px;color:rgba(255,255,255,.6);font-weight:600}
-.mail b{font-size:17px;word-break:break-all}
-.copy{border:0;background:#fff;color:var(--ink);font:inherit;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
-.cbox .btn.main{background:var(--green);justify-content:center}
-.cbox .btn.main:hover{background:var(--green-d)}
-
-footer{border-top:1px solid var(--line);padding:40px 0 50px;font-size:14px;color:var(--mute)}
-.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
-.foot img{height:34px;width:auto;margin-bottom:14px}
-.foot dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0}
-.foot dt{font-weight:700;color:var(--ink2)} .foot dd{margin:0}
-
-.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.blob{animation:none}}
-
-@media (max-width:980px){
-  section{padding:84px 0}
-  .hero{padding:40px 0 80px}
-  .hero-grid,.intro-grid,.prof-grid,.cbox{grid-template-columns:1fr}
-  .art{max-width:420px;margin:10px auto 0}
-  .svc-grid{grid-template-columns:1fr 1fr}
-  .aud-list,.steps{grid-template-columns:1fr 1fr}
-  .prof-grid{gap:40px}
-  .photo{max-width:300px}
-  .cbox{padding:52px 32px}
-}
-@media (max-width:760px){
-  .menu{position:fixed;inset:76px 0 auto 0;flex-direction:column;align-items:stretch;background:var(--bg);padding:12px 20px 24px;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .35s;gap:2px}
-  .menu a{padding:14px 12px;font-size:17px}
-  .menu a.cta{margin:8px 0 0;text-align:center}
-  header.open .menu{transform:none}
-  .burger{display:block}
-  header.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-  header.open .burger span:nth-child(2){opacity:0}
-  header.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-  .brand img{height:34px}
-  .svc-grid,.values,.blocks{grid-template-columns:1fr}
-  .svc.wide{grid-column:auto}
-  .tag{font-size:12.5px;padding:8px 12px}
-}
-@media (max-width:460px){.aud-list,.steps{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-<header id="top">
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="하모니에듀 홈"><img src="logo.png" alt="하모니에듀 HARMONY EDU"></a>
-    <nav class="menu" id="menu">
-      <a href="#about">소개</a>
-      <a href="#services">교육서비스</a>
-      <a href="#process">진행 방법</a>
-      <a href="#ceo">대표 소개</a>
-      <a class="cta" href="#contact">교육 문의</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
+<body data-page="home">
+<header class="gnav" id="gnav"></header>
 <main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="rv">
-        <span class="eyebrow"><i></i>교육서비스업 · 교육 관련 자문 및 강사활동</span>
-        <h1>사람과 현장이<br><span class="g">함께</span> <span class="b">자라는</span><br><span class="o">조화로운</span> 배움</h1>
-        <p class="concept"><b>복지분야 직무교육 · 평생교육 · 인성교육 · 전문가 역량강화</b> 교육서비스와 교육 자문을 제공합니다.</p>
-        <div class="actions">
-          <a class="btn main" href="#contact">교육 문의하기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn ghost" href="#services">교육서비스 보기</a>
-        </div>
-        <div class="chips"><span>복지기관</span><span>학교</span><span>기업체</span><span>지역사회</span></div>
-      </div>
-      <div class="art rv" aria-hidden="true">
-        <span class="blob g"></span><span class="blob b"></span><span class="blob o"></span>
-        <div class="card"><img src="mark.png" alt=""></div>
-        <span class="tag t1"><i></i>직무교육</span>
-        <span class="tag t2"><i></i>평생교육</span>
-        <span class="tag t3"><i></i>인성교육</span>
-        <span class="tag t4"><i></i>역량강화 · 자문</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="intro" id="about">
-    <div class="wrap intro-grid">
-      <div class="rv">
-        <span class="eyebrow"><i></i>ABOUT</span>
-        <h2 style="margin-top:18px">현장의 경험을<br>배움으로 잇습니다</h2>
-      </div>
-      <div class="rv">
-        <p>하모니에듀는 사회복지 현장에서 오랫동안 쌓은 경험을 바탕으로, 복지 분야에 머무르지 않고 평생교육·직무교육·인성교육·전문가 역량강화 교육까지 아우르는 교육서비스 기관입니다.</p>
-        <p>교육 강의와 워크숍, 교육 프로그램 기획·운영 자문, 강사 파견을 통해 개인과 기관의 역량을 키우고, 지역사회에 지속 가능한 학습 환경을 만들어 갑니다.</p>
-        <div class="values">
-          <div class="value"><span class="dot" style="background:var(--green)">현</span><b>현장 중심</b><span>복지 현장의 실제 업무에서 출발하는 교육</span></div>
-          <div class="value"><span class="dot" style="background:var(--blue)">맞</span><b>기관 맞춤</b><span>기관의 상황과 목표에 맞춘 과정 설계</span></div>
-          <div class="value"><span class="dot" style="background:var(--orange)">성</span><b>함께 성장</b><span>배움이 일과 삶으로 이어지는 교육</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <div>
-          <span class="eyebrow"><i></i>SERVICES</span>
-          <h2 style="margin-top:18px">교육서비스</h2>
-        </div>
-        <p class="lead" style="margin:0">복지·보건·문화·인문을 아우르는 교육을 기관과 대상에 맞게 구성합니다.</p>
-      </div>
-      <div class="svc-grid">
-        <article class="svc g rv">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
-          <h3>복지분야 직무교육</h3>
-          <p>사회복지·재가복지·돌봄 현장 종사자의 실무 역량을 키우는 기관 맞춤형 직무교육입니다.</p>
-          <ul><li>종사자 직무역량</li><li>돌봄 실무</li><li>신규·보수교육</li></ul>
-        </article>
-        <article class="svc b rv">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h5"/></svg></div>
-          <h3>평생교육</h3>
-          <p>일반인과 지역주민을 위한 평생학습·자기계발 프로그램을 기획하고 운영합니다.</p>
-          <ul><li>자기계발</li><li>문화·인문</li><li>지역사회 학습</li></ul>
-        </article>
-        <article class="svc o rv">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
-          <h3>인성교육</h3>
-          <p>존중과 배려, 소통을 바탕으로 한 인성교육을 학교·기관·기업 대상에 맞게 진행합니다.</p>
-          <ul><li>소통·관계</li><li>존중·배려</li><li>공동체</li></ul>
-        </article>
-        <article class="svc g rv">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l-3.5 2 1-4-3-2.7 4-.3L12 6l1.5 4 4 .3-3 2.7 1 4z"/><circle cx="12" cy="12" r="10"/></svg></div>
-          <h3>전문가 역량강화</h3>
-          <p>관리자와 전문 인력을 위한 리더십·운영 역량 과정과 워크숍을 제공합니다.</p>
-          <ul><li>관리자 과정</li><li>워크숍</li><li>사례 중심</li></ul>
-        </article>
-        <article class="svc wide rv">
-          <div class="ic" style="color:var(--blue-d)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
-          <h3>교육 자문 · 컨설팅 · 강사 파견</h3>
-          <p>교육 프로그램 기획과 운영 자문, 기관별 교육 체계 개선, 교육 효과 측정과 평가 컨설팅을 지원합니다. 학교·복지기관·기업체에 강사를 파견하고, 산학·민관 연계 공동 교육 프로젝트도 함께합니다.</p>
-          <ul><li>프로그램 기획·운영 자문</li><li>교육 체계 개선</li><li>효과 측정·평가</li><li>강사 파견</li><li>민관 협력</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="aud" id="process">
-    <div class="wrap">
-      <div class="rv">
-        <span class="eyebrow" style="background:#fff;color:var(--blue-d)"><i style="background:var(--blue)"></i>FOR WHOM</span>
-        <h2 style="margin-top:18px">이런 곳과 함께합니다</h2>
-      </div>
-      <div class="aud-list">
-        <div class="aud-item rv"><div class="em">🏡</div><b>복지기관</b><span>노인·재가·장애인 복지기관</span></div>
-        <div class="aud-item rv"><div class="em">🏫</div><b>학교</b><span>학생·교직원 대상 교육</span></div>
-        <div class="aud-item rv"><div class="em">🏢</div><b>기업체</b><span>임직원 직무·인성 교육</span></div>
-        <div class="aud-item rv"><div class="em">🤝</div><b>지역사회</b><span>주민 평생학습·자기계발</span></div>
-      </div>
-      <div class="steps">
-        <div class="step rv"><b>상담</b><span>기관의 교육 대상과 목표, 일정을 함께 확인합니다.</span></div>
-        <div class="step rv"><b>기획</b><span>대상과 목표에 맞춰 교육 내용과 방식을 설계합니다.</span></div>
-        <div class="step rv"><b>교육 운영</b><span>강의·워크숍·실습으로 현장에서 진행합니다.</span></div>
-        <div class="step rv"><b>평가·자문</b><span>교육 효과를 확인하고 다음 과정을 함께 다듬습니다.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="prof" id="ceo">
-    <div class="wrap prof-grid">
-      <div class="rv">
-        <div class="photo"><img src="profile.jpg" alt="하모니에듀 윤은숙 대표"></div>
-        <div class="who"><small>HARMONY EDU</small><strong>윤은숙</strong><span>하모니에듀 대표</span></div>
-      </div>
-      <div>
-        <div class="rv">
-          <span class="eyebrow"><i></i>CEO</span>
-          <h2 style="margin-top:18px">복지 현장에서 쌓은 경험으로<br>교육을 설계합니다</h2>
-        </div>
-        <div class="blocks">
-          <div class="block full rv">
-            <h3>경력</h3>
-            <ul class="career">
-              <li><b>광산구노인복지관</b><em>팀장</em></li>
-              <li><b>사단법인 해피웨이</b><em>팀장</em></li>
-              <li><b>해피재가노인복지센터</b><em>센터장</em></li>
-              <li><b>한마음재가노인복지센터</b><em>시설장</em></li>
-              <li><b>하모니에듀</b><em>대표</em></li>
-            </ul>
-          </div>
-          <div class="block rv">
-            <h3>학력</h3>
-            <p class="edu" style="margin:0"><b>전남대학교 지리학과 졸업</b></p>
-          </div>
-          <div class="block rv">
-            <h3>자격</h3>
-            <div class="certs"><span>사회복지사</span><span>요양보호사</span><span>간호조무사</span><span>장애인활동지원사</span><span>장애인활동지원사지도사</span><span>병원동행매니저</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="cbox rv">
-        <div>
-          <h2>교육이 필요하신가요?</h2>
-          <p>교육 대상, 희망 주제, 일정을 메일로 보내 주시면 기관에 맞는 교육을 제안해 드립니다.</p>
-        </div>
-        <div class="cside">
-          <div class="mail"><div><small>E-mail</small><b id="mail">yougki99@hanmail.net</b></div><button class="copy" id="copy" type="button">복사</button></div>
-          <a class="btn main" href="mailto:yougki99@hanmail.net?subject=%5B%ED%95%98%EB%AA%A8%EB%8B%88%EC%97%90%EB%93%80%5D%20%EA%B5%90%EC%9C%A1%20%EB%AC%B8%EC%9D%98">메일로 문의하기</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <div><img src="logo.png" alt="하모니에듀"><div>© <span id="yr"></span> 하모니에듀 HARMONY EDU</div></div>
-    <dl>
-      <dt>상호</dt><dd>하모니에듀</dd>
-      <dt>대표</dt><dd>윤은숙</dd>
-      <dt>업태</dt><dd>교육서비스업</dd>
-      <dt>업종</dt><dd>교육관련 자문 및 강사활동</dd>
-      <dt>이메일</dt><dd>yougki99@hanmail.net</dd>
-    </dl>
+<section class="hero">
+  <div class="wrap rv">
+    <p class="kicker c">HARMONY EDU</p>
+    <h1 class="display">배움이 사람과<br>현장을 <span class="grad">잇습니다.</span></h1>
+    <p class="sub">복지분야 직무교육 · 평생교육 · 인성교육 · 전문가 역량강화<br>교육서비스와 교육 자문을 제공합니다.</p>
+    <div class="links"><a class="btn" href="programs.html">교육 프로그램 보기</a><a class="more" href="contact.html">교육 문의하기</a></div>
   </div>
-</footer>
+  <div class="hero-visual rv" aria-hidden="true">
+    <div class="ring"><img src="mark.png" alt=""></div>
+    <span class="orb o1"><i></i>복지분야 직무교육</span>
+    <span class="orb o2"><i></i>평생교육</span>
+    <span class="orb o3"><i></i>인성교육</span>
+    <span class="orb o4"><i></i>역량강화 · 자문</span>
+  </div>
+</section>
 
-<script>
-(() => {
-  const h = document.querySelector("header"), b = document.getElementById("burger");
-  addEventListener("scroll", () => h.classList.toggle("scrolled", scrollY > 8), { passive: true });
-  b.addEventListener("click", () => { const o = h.classList.toggle("open"); b.setAttribute("aria-expanded", o); });
-  document.querySelectorAll(".menu a").forEach((a) => a.addEventListener("click", () => h.classList.remove("open")));
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
-  document.querySelectorAll(".rv").forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
-  document.getElementById("yr").textContent = new Date().getFullYear();
-  const c = document.getElementById("copy");
-  c.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(document.getElementById("mail").textContent); c.textContent = "복사됨"; }
-    catch (e) { c.textContent = "직접 복사"; }
-    setTimeout(() => (c.textContent = "복사"), 1600);
-  });
-})();
-</script>
+<section class="statement"><div class="wrap rv">
+  <p>복지 현장에서 쌓은 경험을 교육으로 설계합니다. <span>기관의 목표에 맞춘 교육으로 사람이 자라고, 현장이 함께 성장합니다.</span></p>
+</div></section>
+
+<section style="padding-bottom:14px"><div class="wide tiles">
+  <a class="tile rv" href="programs.html">
+    <p class="kicker">교육 프로그램</p>
+    <h2 class="h2">다섯 가지 교육으로<br>기관에 맞춥니다.</h2>
+    <p class="sub">직무교육부터 교육 자문까지</p>
+    <div class="links"><span class="more">자세히 보기</span></div>
+    <div class="art center-art"><div class="icongrid">
+      <div><i class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></svg></i><span>직무교육</span></div>
+      <div><i class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 4.8 7 4 4 4.5v13c3-.5 6 .3 8 2 2-1.7 5-2.5 8-2v-13c-3-.5-6 .3-8 2z"/><path d="M12 6.5V19.5"/></svg></i><span>평생교육</span></div>
+      <div><i class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 5.5a4.6 4.6 0 0 0-6.5 0L12 6.5l-1-1a4.6 4.6 0 0 0-6.5 6.5l1 1L12 19.5l6.5-6.5 1-1a4.6 4.6 0 0 0 0-6.5z"/></svg></i><span>인성교육</span></div>
+      <div><i class="ic k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="4.5"/><path d="M8.5 12.5 7 21l5-2.8L17 21l-1.5-8.5"/></svg></i><span>역량강화</span></div>
+      <div><i class="ic b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15.5a2 2 0 0 1-2 2H8l-4 3.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/><path d="M8.5 9h7M8.5 12.5h4.5"/></svg></i><span>교육 자문</span></div>
+      <div><i class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-5h4v5"/></svg></i><span>강사 파견</span></div>
+    </div></div>
+  </a>
+  <a class="tile white rv" href="ceo.html">
+    <p class="kicker">대표 소개</p>
+    <h2 class="h2">윤은숙 대표</h2>
+    <p class="sub">노인복지 현장의 팀장, 센터장, 시설장을 거쳐</p>
+    <div class="links"><span class="more">자세히 보기</span></div>
+    <div class="art"><img class="ceo-img" src="ceo.webp" alt="하모니에듀 윤은숙 대표"></div>
+  </a>
+  <a class="tile dark rv" href="about.html">
+    <p class="kicker">하모니에듀 소개</p>
+    <h2 class="h2">현장 중심.<br>기관 맞춤. 함께 성장.</h2>
+    <p class="sub">하모니에듀가 교육을 만드는 방식</p>
+    <div class="links"><span class="more" style="color:#2997FF">자세히 보기</span></div>
+    <div class="art center-art"><div class="venn" aria-hidden="true"><i class="v1"></i><i class="v2"></i><i class="v3"></i><b>HARMONY</b></div></div>
+  </a>
+  <a class="tile rv" href="contact.html">
+    <p class="kicker">교육 문의</p>
+    <h2 class="h2">필요한 교육을<br>알려 주세요.</h2>
+    <p class="sub">대상과 일정에 맞춰 제안해 드립니다</p>
+    <div class="links"><span class="more">문의하기</span></div>
+    <div class="art"><div class="mail-art"><div class="dots"><i></i><i></i><i></i></div>
+      <div class="row"><b>받는 이</b>하모니에듀</div><div class="row"><b>제목</b>[교육 문의] 종사자 직무교육</div><div class="row"><b>일정</b>희망 일정과 인원</div></div></div>
+  </a>
+</div></section>
+<div style="height:96px"></div>
+
+</main>
+<footer class="gfoot" id="gfoot"></footer>
+<script src="site.js"></script>
 </body>
 </html>
